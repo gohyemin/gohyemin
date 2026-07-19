@@ -47,15 +47,13 @@
 
 # 🚀 Featured Projects
 
-📱 ZIP-TIP
-────────────────────────────
+## 📱 [ZIP-TIP](https://github.com/gohyemin/ZIP-TIP)
+
 Personal Finance Management App
 
 Flutter | Django | REST API | SQLite
 
-👉 View Project
-
-────────────────────────────
+👉 [View Project](https://github.com/gohyemin/ZIP-TIP)
 
 ## 🤖 Number Sign Recognition
 
