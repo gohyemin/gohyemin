@@ -51,29 +51,23 @@
 
 Personal Finance Management App
 
-Flutter | Django | REST API | SQLite
-
-👉 [View Project](https://github.com/gohyemin/ZIP-TIP)
-
-## 🤖 Number Sign Recognition
-
-AI Project using Computer Vision
-
-✔ Python
-
-✔ Image Processing
-
-✔ Machine Learning
+**Tech Stack:** Flutter | Django | REST API | SQLite
 
 ---
 
-## 🌿 Spore
+## 🤖 [Number Sign Recognition](https://github.com/donghyuk01/CNumberSignFinalProj)
 
-Software Team Project
+AI-based Hand Sign Recognition using Computer Vision
 
-✔ Git Collaboration
+**Tech Stack:** Python | OpenCV | Machine Learning
 
-✔ Feature Development
+---
+
+## 🌿 [Spore](https://github.com/spore-project/spore)
+
+Collaborative Software Development Project
+
+**Tech Stack:** Python | Git | GitHub
 
 ---
 
