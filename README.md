@@ -47,21 +47,15 @@
 
 # 🚀 Featured Projects
 
-## 📱 ZIP-TIP
+📱 ZIP-TIP
+────────────────────────────
+Personal Finance Management App
 
-Personal Finance App
+Flutter | Django | REST API | SQLite
 
-✔ Flutter
+👉 View Project
 
-✔ Django REST API
-
-✔ JWT Login
-
-✔ Calendar
-
-✔ Expense Management
-
----
+────────────────────────────
 
 ## 🤖 Number Sign Recognition
 
