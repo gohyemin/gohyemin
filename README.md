@@ -55,7 +55,7 @@ Personal Finance Management App
 
 ---
 
-## 🤖 [Number Sign Recognition](https://github.com/donghyuk01/CNumberSignFinalProj)
+## 🤖 [Number Sign Recognition](https://github.com/donghyuk01/CNumberSignFinalProject)
 
 AI-based Hand Sign Recognition using Computer Vision
 
