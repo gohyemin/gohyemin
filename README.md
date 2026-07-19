@@ -74,6 +74,3 @@ Collaborative Software Development Project
 ## 📫 Contact
 
 Email : gohm9464@naver.com
-
-GitHub :
-
