@@ -1,16 +1,93 @@
-## Hi there 👋
+# 👋 Hi, I'm Hyemin Go
 
-<!--
-**gohyemin/gohyemin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+💻 Interested in
+- Artificial Intelligence
+- Embedded Systems
+- Robotics
+- Mobile App Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently Learning
+- Flutter
+- Django
+- Python
+- C/C++
+
+---
+
+## 🛠 Skills
+
+### Languages
+- Python
+- Dart
+- C
+- C++
+- C#
+- HTML
+- CSS
+- JavaScript
+
+### Frameworks
+- Flutter
+- Django
+- Django REST Framework
+
+### Database
+- SQLite
+- MySQL
+
+### Tools
+- Git
+- GitHub
+- VS Code
+- Android Studio
+
+---
+
+# 🚀 Featured Projects
+
+## 📱 ZIP-TIP
+
+Personal Finance App
+
+✔ Flutter
+
+✔ Django REST API
+
+✔ JWT Login
+
+✔ Calendar
+
+✔ Expense Management
+
+---
+
+## 🤖 Number Sign Recognition
+
+AI Project using Computer Vision
+
+✔ Python
+
+✔ Image Processing
+
+✔ Machine Learning
+
+---
+
+## 🌿 Spore
+
+Software Team Project
+
+✔ Git Collaboration
+
+✔ Feature Development
+
+---
+
+## 📫 Contact
+
+Email : gohm9464@naver.com
+
+GitHub :
+
